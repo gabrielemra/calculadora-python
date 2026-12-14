@@ -1,27 +1,39 @@
-# Calculadora Python
+# 🧮 Calculadora em Python
 
-Calculadora simples feita em Python, rodando no terminal. Suporta as quatro operações básicas (soma, subtração, multiplicação e divisão) e permite fazer várias contas seguidas sem precisar reiniciar o programa.
+Uma calculadora simples de terminal criada como exercício de lógica de programação e fundamentos da linguagem Python.
 
-## Como funciona
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Projeto](https://img.shields.io/badge/Tipo-Exerc%C3%ADcio%20de%20estudo-6C757D)
 
-O programa fica em loop pedindo dois números e uma operação, até o usuário digitar `sair`. Também trata erros comuns, como divisão por zero e valores que não são números.
+## ✨ Funcionalidades
 
-## Como rodar
+- Soma, subtração, multiplicação e divisão.
+- Execução de várias operações na mesma sessão.
+- Encerramento ao digitar `sair`.
+- Tratamento de entradas que não representam números.
+- Tratamento de divisão por zero.
 
-1. Tenha o Python instalado
-2. Baixe o arquivo `calculadora.py`
-3. No terminal, rode:
+## 🛠️ Conceitos praticados
 
-\`\`\`
+- Estruturas condicionais (`if`, `elif`, `else`).
+- Laços de repetição (`while`).
+- Controle de fluxo (`break` e `continue`).
+- Conversão de tipos com `float()`.
+- Tratamento de exceções com `try` e `except`.
+
+## ▶️ Como executar
+
+1. Instale o Python 3.
+2. Clone este repositório.
+3. Execute no terminal:
+
+```bash
 python calculadora.py
-\`\`\`
+```
 
-## O que pratiquei aqui
+## 📌 Objetivo
 
-- Estruturas condicionais (`if`, `elif`, `else`)
-- Loops (`while`) e controle de fluxo (`break`, `continue`)
-- Tratamento de erros com `try`/`except`
-- Conversão de tipos (`float`, `input`)
+Este exercício faz parte dos meus estudos de Engenharia de Software e representa a prática inicial de lógica, entrada e saída de dados e tratamento de erros.
 
 ---
-Projeto feito durante meus estudos de Engenharia de Software na UniCesumar.
+**Autoria:** [Gabriele Moreira Pereira](https://github.com/gabrielemra)
